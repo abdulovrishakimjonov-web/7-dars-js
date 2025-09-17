@@ -6,3 +6,18 @@
  va Function har doyim retorin qiladi yani nimanidur qaytaradi. va hech qachon returindan keyin cod ishlamaydi
 
 va Function har doyim retuin qiladi retuin qilmagan holatda esa indifid qaytaradi
+
+
+collback Function boshqa nir Function tomonidan chiqariilgan Function bolib odiyroq deb 
+tanlayniz bu Function amalyoda keng qolash yahsh dasturlash practikasudir collback 
+Functionlar boshqa Functionlarga argument sfatida uzatiladi va kerak bolganda chaqirladii.
+
+factor-Function- bu javaskribda va boshqa darturlarda obyetk yaratish uchun ilatiladigan Functionsiadur.
+U bir nrcha obyectni yaratish uchun ishlatish munkun va odatda new operatorni  ohshash tarzda 
+lekin uni urniga Functionda foydalandadi factor-Function-yordamida yangi obyetktlar 
+yaratladi va bu obyectlar oziga hos xususiyatlarga va metodikalarga ega bolishi munkun
+
+javaskribda higher-order Functionlar boshqa funcsiyalani olish argument sifatida 
+olish yoki Function qaratish imkoniyatiga ega bolgan Functiondir 
+bu Functionlarni o`z ichiga qabul qilish va ularni boshq Functionlarga uzatish 
+o`z ichiga olish yoki qaytarish imkoniyatlarni beradi.
