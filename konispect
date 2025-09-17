@@ -1,0 +1,8 @@
+ Function turlari
+
+ Function bu js eng asasiy chunchalardan biri Function qachon ishlaydi faqatgina chaqairilgandagina ishlayddi
+ va Function qayerdi ishlaydi u faqatgina chaqqirilgan joyidagina ishlaydi va Function 
+ parametor , va argumet, digan yani parametorlarni cheksiz bersa boladi 
+ va Function har doyim retorin qiladi yani nimanidur qaytaradi. va hech qachon returindan keyin cod ishlamaydi
+
+va Function har doyim retuin qiladi retuin qilmagan holatda esa indifid qaytaradi
