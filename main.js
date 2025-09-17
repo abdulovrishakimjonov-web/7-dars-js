@@ -64,19 +64,19 @@
 
 // 6
 
-function son(n) {
-  let a = 0, b = 1;        
-  let resu = [];    
+// function son(n) {
+//   let a = 0, b = 1;        
+//   let resu = [];    
 
-  for (let i = 0; i < n; i++) {
-    resu.push(a);          
-    let next = a + b;        
-    a = b;                 
-    b = next;            
-  }
-  return resu;     
-}
-console.log(son(10)); 
+//   for (let i = 0; i < n; i++) {
+//     resu.push(a);          
+//     let next = a + b;        
+//     a = b;                 
+//     b = next;            
+//   }
+//   return resu;     
+// }
+// console.log(son(10)); 
 
 
 
